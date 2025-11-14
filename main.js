@@ -10,17 +10,6 @@ const modalWebsite = document.getElementById("modal-website");
 const modalAddress = document.getElementById("modal-address");
 const modalCompany = document.getElementById("modal-company");
 let usersData = [];
-function showErrorMessage(msg, isNotFound = false) {
-  error.textContent = msg;
-  if (isNotFound) {
-    error.classList.add("not-found");
-  } else {
-    error.classList.remove("not-found");
-    
-  }
-  error.style.display = "block";
-
-}
 async function getUsers() {
   try {
     loading.style.display = "flex";
