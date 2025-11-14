@@ -1,6 +1,5 @@
 const userList = document.getElementById("user-list");
 const loading = document.getElementById("loading");
-const error = document.getElementById("error"); 
 const searchInput = document.getElementById("search");
 const modal = document.getElementById("user-modal");
 const closeModal = document.getElementById("close-modal");
