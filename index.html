@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Malumotlar bazasi</title>
+  <link rel="stylesheet" href="./main.css" />
+</head>
+<body>
+  <header>
+    <div class="logo"> Malumotlar bazasi</div>
+    <div class="search-button">
+      <input type="text" id="search" placeholder="Search user..." autocomplete="off" />
+      
+    </div>
+  </header>
+
+ <main class="container">
+  <div id="loading" class="loading">
+    <p>Ma'lumot yuklanmoqda...</p>
+  </div>
+  <div id="user-list" class="user-list"></div>
+</main>
+  <div id="user-modal" class="modal">
+    <div class="modal-content">
+      <span id="close-modal" class="close">&times;</span>
+      <h2 id="modal-name"></h2>
+      <p><strong>Email:</strong> <span id="modal-email"></span></p>
+      <p><strong>Phone:</strong> <span id="modal-phone"></span></p>
+      <p><strong>Website:</strong> <span id="modal-website"></span></p>
+      <p><strong>Address:</strong> <span id="modal-address"></span></p>
+      <p><strong>Company:</strong> <span id="modal-company"></span></p>
+    </div>
+  </div>
+  <script src="./main.js"></script>
+</body>
+</html>
